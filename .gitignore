@@ -1,0 +1,21 @@
+# sbt build outputs
+target/
+project/target/
+project/project/
+
+# sbt build definition cache
+.bsp/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.metals/
+.bloop/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
